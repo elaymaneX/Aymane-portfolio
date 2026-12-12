@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { Image } from 'astro:assets';
 import portrait from '../../assets/hero-portrait.png';
+import xcontrolLogo from '../../assets/logos/xcontrol.png';
 import upvLogo from '../../assets/logos/upv.png';
 import owLogo from '../../assets/logos/oliver-wyman.png';
 import amazonLogo from '../../assets/logos/amazon.svg';
@@ -26,6 +27,7 @@ const featuredProjects = (await localizedEntries('projects', lang))
 // The CV button appears once public/cv.pdf exists
 const hasCv = existsSync('public/cv.pdf');
 const companies = [
+  { name: 'Xcontrol', logo: xcontrolLogo, bg: '#ffffff' },
   { name: 'Amazon', logo: amazonLogo, bg: '#ffffff', pad: true },
   { name: 'Oliver Wyman', logo: owLogo },
   { name: 'UPV', logo: upvLogo },

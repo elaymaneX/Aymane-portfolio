@@ -22,8 +22,8 @@ const en = {
     // Glued to the start of the 'internet' line (no space), e.g. French d’
     titleInternetPrefix: '',
     titleInternet: 'internet',
-    subtitle: "Quantitative data scientist and ML engineer. I started building forecasting systems and data pipelines at Amazon, then went deeper into the quantitative side through a master’s in quantum photonics, modeling how light interacts with tissue, physics-informed ML, signal recovery from noisy data. Now I’m bringing that to quantitative finance and AI agents. I like hard problems, messy data, and first-principles thinking.",
-    role: 'Quantitative Data Scientist & ML Engineer',
+    subtitle: "Quantitative data scientist and ML engineer. I started building forecasting systems and data pipelines at Amazon, then went deeper into the quantitative side through a master’s in quantum photonics, modeling how light interacts with tissue, physics-informed ML, signal recovery from noisy data. Today I run Xcontrol, the ERP for Moroccan SMEs I co-founded, and bring the same rigor to quantitative finance and AI agents. I like hard problems, messy data, and first-principles thinking.",
+    role: 'ML Engineer · CEO & Co-founder of Xcontrol',
     cards: [
       { title: 'Quant & Data Science', text: 'Forecasting, signal recovery and financial modelling.' },
       { title: 'ML Engineering', text: 'Physics-informed models and production data pipelines.' },
@@ -145,8 +145,8 @@ const es: Dict = {
     titleOfThe: '',
     titleInternetPrefix: 'de ',
     titleInternet: 'internet',
-    subtitle: "Data scientist cuantitativo e ingeniero ML. Empecé construyendo sistemas de forecasting y pipelines de datos en Amazon, y luego profundicé en lo cuantitativo con un máster en fotónica cuántica, modelado de interacción luz-tejido, ML informado por física, recuperación de señal a partir de datos ruidosos. Ahora llevo todo eso al mundo de las finanzas cuantitativas y los agentes de IA. Me gustan los problemas difíciles, los datos desordenados y pensar desde primeros principios.",
-    role: 'Científico de datos cuantitativo e ingeniero de ML',
+    subtitle: "Data scientist cuantitativo e ingeniero ML. Empecé construyendo sistemas de forecasting y pipelines de datos en Amazon, y luego profundicé en lo cuantitativo con un máster en fotónica cuántica, modelado de interacción luz-tejido, ML informado por física, recuperación de señal a partir de datos ruidosos. Hoy dirijo Xcontrol, el ERP para pymes marroquíes que cofundé, y llevo ese mismo rigor a las finanzas cuantitativas y los agentes de IA. Me gustan los problemas difíciles, los datos desordenados y pensar desde primeros principios.",
+    role: 'Ingeniero de ML · CEO y cofundador de Xcontrol',
     cards: [
       { title: 'Ciencia de datos cuantitativa', text: 'Forecasting, recuperación de señal y modelización financiera.' },
       { title: 'Ingeniería de ML', text: 'Modelos informados por la física y pipelines de datos en producción.' },
@@ -263,8 +263,8 @@ const fr: Dict = {
     titleOfThe: '',
     titleInternetPrefix: 'd’',
     titleInternet: 'Internet',
-    subtitle: "Data scientist spécialisé en méthodes quantitatives et ingénieur ML. J’ai commencé par construire des systèmes de prévision et des pipelines de données chez Amazon, puis j’ai approfondi le côté quantitatif avec un master en photonique quantique, modélisation de l’interaction lumière-tissu, ML guidé par la physique, reconstruction de signaux à partir de données bruitées. Aujourd’hui, j’apporte tout ça à la finance quantitative et aux agents IA. J’aime les problèmes difficiles, les données désordonnées et la réflexion par premiers principes.",
-    role: 'Data scientist spécialisé en méthodes quantitatives et ingénieur ML',
+    subtitle: "Data scientist spécialisé en méthodes quantitatives et ingénieur ML. J’ai commencé par construire des systèmes de prévision et des pipelines de données chez Amazon, puis j’ai approfondi le côté quantitatif avec un master en photonique quantique, modélisation de l’interaction lumière-tissu, ML guidé par la physique, reconstruction de signaux à partir de données bruitées. Aujourd’hui, je dirige Xcontrol, l’ERP pour les PME marocaines que j’ai cofondé, et j’apporte la même rigueur à la finance quantitative et aux agents IA. J’aime les problèmes difficiles, les données désordonnées et la réflexion par premiers principes.",
+    role: 'Ingénieur ML · CEO et cofondateur de Xcontrol',
     cards: [
       { title: 'Data science quantitative', text: 'Prévision, reconstruction de signaux et modélisation financière.' },
       { title: 'Ingénierie ML', text: 'Modèles guidés par la physique et pipelines de données en production.' },

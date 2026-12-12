@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { Image } from 'astro:assets';
 import aboutPhoto from '../../assets/about.jpeg';
+import xcontrolLogo from '../../assets/logos/xcontrol.png';
 import upvLogo from '../../assets/logos/upv.png';
 import owLogo from '../../assets/logos/oliver-wyman.png';
 import amazonLogo from '../../assets/logos/amazon.svg';
@@ -16,6 +17,7 @@ const copy = about[lang];
 
 // Language-independent parts; text (role, period, bullets...) comes from i18n/about.ts by position
 const experience = [
+  { company: 'Xcontrol (xcontrol.ma)', logo: { src: xcontrolLogo, alt: 'Xcontrol', bg: '#ffffff' } },
   { company: 'CVBLabs, UPV', logo: { src: upvLogo, alt: 'UPV' } },
   { company: 'Oliver Wyman, HackatOW', logo: { src: owLogo, alt: 'Oliver Wyman' } },
   { company: 'Amazon', logo: { src: amazonLogo, alt: 'Amazon', bg: '#ffffff', pad: true } },
@@ -34,11 +36,11 @@ const languages = [
 
 const skillGroups = [
   ['Python', 'Java', 'SQL', 'C', 'C++', 'MATLAB'],
-  ['PyTorch', 'JAX', 'TensorFlow', 'Scikit-learn', 'XGBoost', 'LangChain', 'Anthropic API'],
-  ['FastAPI', 'Node.js', 'Spring', 'REST APIs'],
-  ['Astro', 'React', 'TypeScript', 'HTML/CSS'],
+  ['PyTorch', 'JAX', 'TensorFlow', 'Scikit-learn', 'XGBoost', 'LangChain', 'Claude API', 'n8n'],
+  ['Django', 'FastAPI', 'Node.js', 'PostgreSQL', 'Celery / Redis', 'REST APIs'],
+  ['React', 'TypeScript', 'Astro', 'Next.js', 'HTML/CSS'],
   ['Pandas', 'NumPy', 'Redshift', 'Power BI', 'Tableau', 'QuickSight'],
-  ['Docker', 'Kubernetes', 'GCP', 'AWS', 'CI/CD', 'Git'],
+  ['AWS', 'Docker', 'Supabase', 'Vercel', 'Kubernetes', 'GCP', 'CI/CD', 'Git'],
 ].map((items, i) => ({ label: copy.skillLabels[i], items }));
 
 ---

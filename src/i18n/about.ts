@@ -6,11 +6,20 @@ const en = {
   heading: "Hey, I'm",
   bio: [
     "Quantitative Data Scientist and ML Engineer with a double degree in Computer Science and Business, plus a master's in Quantum Information & Photonics from UPV Valencia. I've built ETL pipelines and dashboards at Amazon, won a pan-European data science challenge with Oliver Wyman, and done physics-informed ML research in optical imaging.",
-    "Now I'm carving my way into quantitative finance and agentic AI, applying the same mathematical rigor to markets and autonomous systems. I like hard problems, messy data, and first-principles thinking.",
+    "I'm also the CEO and co-founder of Xcontrol, an ERP for Moroccan SMEs. Now I'm carving my way into quantitative finance and agentic AI, applying the same mathematical rigor to markets and autonomous systems. I like hard problems, messy data, and first-principles thinking.",
   ],
   help: 'How can I help you?',
   experienceHeading: 'Experience',
   experience: [
+    {
+      role: 'CEO & Co-founder',
+      period: 'Sep 2026 - Present',
+      bullets: [
+        'Co-founded and lead Xcontrol, a multi-tenant ERP built from scratch for Moroccan SMEs, live at xcontrol.ma.',
+        'Shipped invoicing, accounting, inventory, purchasing, CRM, POS, HR, payroll and projects, plus AI assistant and e-invoicing plugins.',
+        'Stack: Django, PostgreSQL with Row Level Security, Celery/Redis, React + TypeScript, deployed on AWS (EC2, RDS, CloudFront, SES).',
+      ],
+    },
     {
       role: 'Research Intern',
       period: 'Mar 2026 - Sep 2026',
@@ -93,11 +102,20 @@ const es: AboutCopy = {
   heading: 'Hola, soy',
   bio: [
     'Científico de datos cuantitativo e ingeniero de ML con doble grado en Ingeniería Informática y ADE, y un máster en Información Cuántica y Fotónica por la UPV de Valencia. He construido pipelines ETL y dashboards en Amazon, ganado un reto paneuropeo de ciencia de datos con Oliver Wyman e investigado en ML informado por la física aplicado a imagen óptica.',
-    'Ahora me abro camino en las finanzas cuantitativas y la IA agéntica, aplicando el mismo rigor matemático a los mercados y a los sistemas autónomos. Me gustan los problemas difíciles, los datos desordenados y pensar desde primeros principios.',
+    'También soy CEO y cofundador de Xcontrol, un ERP para pymes marroquíes. Ahora me abro camino en las finanzas cuantitativas y la IA agéntica, aplicando el mismo rigor matemático a los mercados y a los sistemas autónomos. Me gustan los problemas difíciles, los datos desordenados y pensar desde primeros principios.',
   ],
   help: '¿Cómo puedo ayudarte?',
   experienceHeading: 'Experiencia',
   experience: [
+    {
+      role: 'CEO y cofundador',
+      period: 'Sep 2026 - Actualidad',
+      bullets: [
+        'Cofundé y dirijo Xcontrol, un ERP multi-tenant construido desde cero para pymes de Marruecos, en producción en xcontrol.ma.',
+        'Facturación, contabilidad, inventario, compras, CRM, TPV, RRHH, nóminas y proyectos, más plugins de asistente IA y factura electrónica.',
+        'Stack: Django, PostgreSQL con Row Level Security, Celery/Redis, React + TypeScript, desplegado en AWS (EC2, RDS, CloudFront, SES).',
+      ],
+    },
     {
       role: 'Investigador en prácticas',
       period: 'mar 2026 - sep 2026',
@@ -178,11 +196,20 @@ const fr: AboutCopy = {
   heading: 'Salut, je suis',
   bio: [
     "Data scientist spécialisé en méthodes quantitatives et ingénieur ML, avec un double diplôme en informatique et en gestion d'entreprise, et un master en information quantique et photonique de l'UPV de Valence. J'ai construit des pipelines ETL et des tableaux de bord chez Amazon, remporté un challenge paneuropéen de data science avec Oliver Wyman et mené des recherches en ML informé par la physique appliqué à l'imagerie optique.",
-    "Je me lance maintenant dans la finance quantitative et l'IA agentique, en appliquant la même rigueur mathématique aux marchés et aux systèmes autonomes. J'aime les problèmes difficiles, les données désordonnées et le raisonnement par principes premiers.",
+    "Je suis aussi CEO et cofondateur de Xcontrol, un ERP pour les PME marocaines. Je me lance maintenant dans la finance quantitative et l'IA agentique, en appliquant la même rigueur mathématique aux marchés et aux systèmes autonomes. J'aime les problèmes difficiles, les données désordonnées et le raisonnement par principes premiers.",
   ],
   help: 'Comment puis-je vous aider ?',
   experienceHeading: 'Expérience',
   experience: [
+    {
+      role: 'CEO et cofondateur',
+      period: 'Sept. 2026 - Aujourd’hui',
+      bullets: [
+        'Cofondateur et dirigeant de Xcontrol, un ERP multi-tenant conçu de zéro pour les PME marocaines, en production sur xcontrol.ma.',
+        'Facturation, comptabilité, stocks, achats, CRM, caisse, RH, paie et projets, plus des plugins d’assistant IA et de facture électronique.',
+        'Stack : Django, PostgreSQL avec Row Level Security, Celery/Redis, React + TypeScript, déployé sur AWS (EC2, RDS, CloudFront, SES).',
+      ],
+    },
     {
       role: 'Stagiaire de recherche',
       period: 'mars 2026 - sept. 2026',
