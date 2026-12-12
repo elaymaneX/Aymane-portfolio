@@ -13,7 +13,7 @@ const en = {
   experience: [
     {
       role: 'CEO & Co-founder',
-      period: 'Sep 2026 - Present',
+      period: 'Aug 2026 - Present',
       bullets: [
         'Co-founded and lead Xcontrol, a multi-tenant ERP built from scratch for Moroccan SMEs, live at xcontrol.ma.',
         'Shipped invoicing, accounting, inventory, purchasing, CRM, POS, HR, payroll and projects, plus AI assistant and e-invoicing plugins.',
@@ -109,7 +109,7 @@ const es: AboutCopy = {
   experience: [
     {
       role: 'CEO y cofundador',
-      period: 'Sep 2026 - Actualidad',
+      period: 'Ago 2026 - Actualidad',
       bullets: [
         'Cofundé y dirijo Xcontrol, un ERP multi-tenant construido desde cero para pymes de Marruecos, en producción en xcontrol.ma.',
         'Facturación, contabilidad, inventario, compras, CRM, TPV, RRHH, nóminas y proyectos, más plugins de asistente IA y factura electrónica.',
@@ -203,7 +203,7 @@ const fr: AboutCopy = {
   experience: [
     {
       role: 'CEO et cofondateur',
-      period: 'Sept. 2026 - Aujourd’hui',
+      period: 'Août 2026 - Aujourd’hui',
       bullets: [
         'Cofondateur et dirigeant de Xcontrol, un ERP multi-tenant conçu de zéro pour les PME marocaines, en production sur xcontrol.ma.',
         'Facturation, comptabilité, stocks, achats, CRM, caisse, RH, paie et projets, plus des plugins d’assistant IA et de facture électronique.',
