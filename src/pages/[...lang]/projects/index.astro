@@ -38,8 +38,7 @@ const linkAttrs = (p) => {
 
   <!-- Featured Projects: inside the container so they line up with the grid, as wide as two cards -->
   <section class="container">
-  <h2 class="projects-section__title">{ui.analysisTitle}</h2>
-  <p class="projects-section__desc">{ui.analysisDesc}</p>
+  <h2 class="projects-section__title">{t(lang).home.featuredA} {t(lang).home.featuredB}</h2>
   {featured.map(project => {
     const Card = cardTag(project);
     return (
